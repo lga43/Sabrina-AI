@@ -1,0 +1,44 @@
+// Generated from the FundsXP knowledge/ folder. Static imports so the bundler ships every
+// document with the server build (the original read the folder from disk at runtime).
+import d0 from './admin-input-formats-fundsxp.json' with { type: 'json' };
+import d1 from './ai-conviction-scores.json' with { type: 'json' };
+import d2 from './bain-pe-midyear-2026.json' with { type: 'json' };
+import d3 from './cfo-story.json' with { type: 'json' };
+import d4 from './continuation-fund-pricing-formula.json' with { type: 'json' };
+import d5 from './debevoise-pe-midyear-outlook-2026.json' with { type: 'json' };
+import d6 from './evercore-h1-2026-secondary-market-review.json' with { type: 'json' };
+import d7 from './family-office-operating-manual.json' with { type: 'json' };
+import d8 from './family-office-stress-tests.json' with { type: 'json' };
+import d9 from './fund-buckets-classification.json' with { type: 'json' };
+import d10 from './fund-risk-profiles.json' with { type: 'json' };
+import d11 from './fundsxp-ai-platform-faqs.json' with { type: 'json' };
+import d12 from './fundsxp-median-price-calculator.json' with { type: 'json' };
+import d13 from './geopolitical-rebalancing-iran-risk.json' with { type: 'json' };
+import d14 from './gp-30-qna-continuation-nav-jv.json' with { type: 'json' };
+import d15 from './gp-carried-interest-balance.json' with { type: 'json' };
+import d16 from './gp-commitment-amount.json' with { type: 'json' };
+import d17 from './gp-elaborate-faqs-fundsxp.json' with { type: 'json' };
+import d18 from './gp-eval-fundsxp.json' with { type: 'json' };
+import d19 from './gp-eval-perplexity.json' with { type: 'json' };
+import d20 from './gp-multiasset-continuation-fund.json' with { type: 'json' };
+import d21 from './gp-proposed-continuation-fund.json' with { type: 'json' };
+import d22 from './liability-aware-operating-manuals.json' with { type: 'json' };
+import d23 from './lp-30-qna-secondary-nav-jv.json' with { type: 'json' };
+import d24 from './lpac-memo-template.json' with { type: 'json' };
+import d25 from './lp-elaborate-responses-larry.json' with { type: 'json' };
+import d26 from './lp-flowchart-decision-logic.json' with { type: 'json' };
+import d27 from './lp-objectives-constraints.json' with { type: 'json' };
+import d28 from './lp-secondary-decision-matrix.json' with { type: 'json' };
+import d29 from './market-conditions-playbook.json' with { type: 'json' };
+import d30 from './mckinsey-global-private-markets-2026.json' with { type: 'json' };
+import d31 from './mercer-continuation-vehicles-2025.json' with { type: 'json' };
+import d32 from './morgan-stanley-pe-2026.json' with { type: 'json' };
+import d33 from './nyppex-midyear-2026-continuation-funds.json' with { type: 'json' };
+import d34 from './pension-insurance-liquidity-policy.json' with { type: 'json' };
+import d35 from './pension-insurance-lp-operating-manual.json' with { type: 'json' };
+import d36 from './private-company-pricing.json' with { type: 'json' };
+import d37 from './secondary-market-terminology.json' with { type: 'json' };
+import d38 from './ssc-secondaries-liquidity-2026.json' with { type: 'json' };
+import d39 from './warrant-pricing.json' with { type: 'json' };
+
+export const KNOWLEDGE_DOCS = [d0, d1, d2, d3, d4, d5, d6, d7, d8, d9, d10, d11, d12, d13, d14, d15, d16, d17, d18, d19, d20, d21, d22, d23, d24, d25, d26, d27, d28, d29, d30, d31, d32, d33, d34, d35, d36, d37, d38, d39];

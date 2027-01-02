@@ -1,0 +1,5 @@
+{
+  "id": "ai-conviction-scores",
+  "title": "AI Conviction Scores and Implied Annual Return",
+  "content": "When evaluating a GP's projected returns for a Continuation Fund:\n1. The AI should generate its own Conviction Scores for the GP's projections using historical returns of similar investments (e.g., Venture).\n2. The AI should ask the LP if their Conviction Scores differ, and generate both the AI's and the LP's Conviction Scores in a report.\n3. The AI should apply these Conviction Scores (0-1.0 or Percentages) to each projected Return and Distribution to create Adjusted Projections.\n4. The AI must calculate the implied Annual Return mathematically from the GP's projected investment multiple and holding period (e.g., a 2.2x multiple over 7 years implies an Annual Return of approximately 11.9%, but if a 10% annual return for 7 years is stated, the true multiple is 1.94x. The AI should perform the correct calculation).\n5. Compare the AI's implied Annual Return to the LP's minimum annual return to generate a pass/fail recommendation."
+}

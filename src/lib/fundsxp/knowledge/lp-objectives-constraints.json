@@ -1,0 +1,5 @@
+{
+  "id": "lp-objectives-constraints",
+  "title": "LP Objectives and Constraints",
+  "content": "When an LP asks about a proposed Continuation Fund, the AI must first ask the LP for their Objectives and Constraints to refine the AI recommendation.\n\nPossible LP Objectives include:\n- I need liquidity (Take CASH)\n- I need a minimum annual return of 7% on remaining portfolio companies (AI must calculate implied Annual Return from GP's investment multiple and compare)\n- I need a minimum quarterly distribution rate of 5% on capital contributed to the fund\n\nPossible LP Constraints include:\n- I am overweight my allocation to venture (Take CASH)\n- Our investment policy does not allow us to hold funds longer than 12 years (Take CASH)"
+}

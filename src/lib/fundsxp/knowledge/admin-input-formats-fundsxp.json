@@ -1,0 +1,15 @@
+{
+  "id": "admin-input-formats-fundsxp",
+  "title": "Administrator Input Formats for FundsXP",
+  "category": "Platform Operations",
+  "docType": "manual",
+  "topic_tags": [],
+  "audience": "internal",
+  "sourceDate": "2026-06-27",
+  "priority": "high",
+  "compliance_sensitivity": "high",
+  "version": "1.0",
+  "filename": "2025-11-10 8.30am Administrator Input Formats_FundsXP.docx",
+  "summary": "Internal FundsXP administrator guide for tracking and updating base prices by fund strategy, EV/EBITDA multiples by industry, and scoring tables. Includes the basic and advanced versions of the base price input format, and describes the score adjustment process based on recent auction price results.",
+  "content": "Administrator Input Formats for FundsXP\n\nBase Price: Basic Version\nAdministrators track base prices by fund strategy over time.\nFund Strategy | Base Price (% of NAV) as of November 1, 2025:\nBuyout: 70.15, Growth: 70.15, Infrastructure: 67.85, Private Debt/Mezzanine: 67.85, Private Credit: 67.85, Distressed Debt: 67.85, Natural Resources: 67.85, Secondaries: 67.85, Real Estate: 66.35, Venture: 66.35\n\nBase Price: Advanced Version (includes industry and EV/EBITDA data)\nFund Strategy | Industry | EV/EBITDA | Base Price (% of NAV):\nBuyout | Industrials | 16.7x | 70.15\nGrowth | Healthcare | 16.7x | 70.15\nInfrastructure | Utilities | 13.1x | 67.85\nPrivate Debt/Mezzanine | Consumer Discretionary | 17.4x | 67.85\nPrivate Credit | Consumer Discretionary | 17.4x | 67.85\nDistressed Debt | Consumer Staples | 17.3x | 67.85\nNatural Resources | Energy | 7.4x | 67.85\nSecondaries | Communications | 13.1x | 67.85\nReal Estate | Real Estate | 21.2x | 66.35\nVenture | Info Tech | 27.2x | 66.35\nAverage EV/EBITDA: 24.4x\n\nScores: Administrators need ability to adjust Scores periodically, based on price results of recent auctions.\nScore Input Report for Administrator:\nFund's Called % (% of Commitment) | Score: 90-100% = 5, 70-89% = 4, 55-69% = 3, 25-54% = 2, 0-24% = 1\nFund's Age | Score: 1-3 years = 1, 4-6 years = 4, 7-9 years = 5, 10-12 years = 2, 13+ years = 1\nFund's Primary Investment Region | Score: USA/Canada = 5, Western Europe = 4, Rest of World = 3\nFund's Investment Performance (Investment Multiple) | Score: 1.5x or higher = 5, 1.0 to 1.49x = 4, Less than 1.0x = 2\nFund's Strategy | Score: Buyout = 5, Growth = 5, Private Credit = 4, Distressed Debt = 4, Natural Resources = 4, Secondaries = 4, Real Estate = 3, Venture = 3\n\nAdministrators should update scores periodically based on results from recent auctions completed on the platform. There should be a Submit button with message back saying Updated to confirm the changes were saved."
+}
